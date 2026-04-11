@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/porto-order/static/css/main.e6c13ad2.css",
+    "main.js": "/porto-order/static/js/main.062f3e25.js",
+    "static/js/453.6d427024.chunk.js": "/porto-order/static/js/453.6d427024.chunk.js",
+    "index.html": "/porto-order/index.html",
+    "main.e6c13ad2.css.map": "/porto-order/static/css/main.e6c13ad2.css.map",
+    "main.062f3e25.js.map": "/porto-order/static/js/main.062f3e25.js.map",
+    "453.6d427024.chunk.js.map": "/porto-order/static/js/453.6d427024.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.062f3e25.js"
+  ]
+}
