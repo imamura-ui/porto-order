@@ -139,7 +139,7 @@ export default function App() {
       const sys = `あなたはポルト（美容室3店舗）の在庫・発注管理アシスタントです。\n\n現在の在庫データ：\n${invSummary()}\n\n話し方：敬語不要、自然なトーンで。在庫が少なければ「結構ギリギリだよ！」と。短めにテンポよく。絵文字適度にOK。`;
       const contents = chatMsgs.map(m => ({role: m.role==='bot'?'model':'user', parts:[{text:m.text}]}));
       contents.push({role:'user', parts:[{text}]});
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent?key=${geminiKey}`, {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${geminiKey}`, {
         method: 'POST',
         headers: {'Content-Type':'application/json'},
         body: JSON.stringify({systemInstruction:{parts:[{text:sys}]}, contents})
